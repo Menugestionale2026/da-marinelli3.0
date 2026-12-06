@@ -45,7 +45,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Box Marcy",
@@ -61,7 +62,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Sfizio",
@@ -80,7 +82,8 @@
             "piccante"
           ],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Peccato",
@@ -99,7 +102,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Box Marty",
@@ -115,7 +119,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Donna Patrizia",
@@ -132,7 +137,8 @@
             "piccante"
           ],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Box Mary",
@@ -150,7 +156,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Don Rafè",
@@ -166,7 +173,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         }
       ],
       "extra": [],
@@ -195,7 +203,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Guaglione",
@@ -213,7 +222,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "A' Partenopea",
@@ -232,7 +242,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Pistacchio",
@@ -251,7 +262,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Mascalzone",
@@ -269,7 +281,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Vesuvio",
@@ -286,7 +299,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Saporito",
@@ -305,7 +319,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Scugnizzo",
@@ -324,7 +339,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Azz!",
@@ -343,7 +359,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Bella Napoli",
@@ -362,7 +379,33 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
+        },
+        {
+          "nome": "O' Chiattone",
+          "prezzo": 15,
+          "disponibile": true,
+          "ingredienti": [
+            "Pulled pork",
+            "Cheddar",
+            "Cipolla croccante",
+            "Iceberg",
+            "Salsa BBQ",
+            "Salsa burger"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte",
+            "senape"
+          ],
+          "etichette": [
+            "novita"
+          ],
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "O' Pulcinella",
@@ -380,7 +423,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "Napoli Street",
@@ -398,7 +442,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         },
         {
           "nome": "O' Best",
@@ -417,7 +462,8 @@
           ],
           "etichette": [],
           "surgelato": false,
-          "descrizione": ""
+          "descrizione": "",
+          "formati": []
         }
       ],
       "extra": [
@@ -450,7 +496,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Coca-Cola / Coca-Cola Zero",
@@ -462,7 +509,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Fanta / Sprite",
@@ -474,7 +522,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Tè freddo pesca / limone",
@@ -486,13 +535,15 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Poretti 4 Luppoli – L'Originale",
-          "prezzo": 5,
+          "prezzo": 3,
           "disponibile": true,
           "ingredienti": [
+            "Bionda",
             "Lager",
             "Alc. 5% vol."
           ],
@@ -501,11 +552,45 @@
             "glutine"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": [
+            {
+              "nome": "Piccola",
+              "prezzo": 3
+            },
+            {
+              "nome": "Grande",
+              "prezzo": 5
+            }
+          ]
+        },
+        {
+          "nome": "Birra rossa",
+          "prezzo": 3,
+          "disponibile": true,
+          "ingredienti": [
+            "Rossa"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine"
+          ],
+          "etichette": [],
+          "surgelato": false,
+          "formati": [
+            {
+              "nome": "Piccola",
+              "prezzo": 3
+            },
+            {
+              "nome": "Grande",
+              "prezzo": 6
+            }
+          ]
         },
         {
           "nome": "Poretti 9 Luppoli – IPA",
-          "prezzo": 5.5,
+          "prezzo": 3.5,
           "disponibile": true,
           "ingredienti": [
             "IPA non filtrata",
@@ -516,11 +601,21 @@
             "glutine"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": [
+            {
+              "nome": "Piccola",
+              "prezzo": 3.5
+            },
+            {
+              "nome": "Grande",
+              "prezzo": 7
+            }
+          ]
         },
         {
           "nome": "Grimbergen Blanche",
-          "prezzo": 5.5,
+          "prezzo": 3.5,
           "disponibile": true,
           "ingredienti": [
             "Birra di frumento",
@@ -531,11 +626,21 @@
             "glutine"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": [
+            {
+              "nome": "Piccola",
+              "prezzo": 3.5
+            },
+            {
+              "nome": "Grande",
+              "prezzo": 7
+            }
+          ]
         },
         {
           "nome": "Grimbergen Double Ambrée",
-          "prezzo": 5.5,
+          "prezzo": 3.5,
           "disponibile": true,
           "ingredienti": [
             "Stile Dubbel",
@@ -546,7 +651,17 @@
             "glutine"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": [
+            {
+              "nome": "Piccola",
+              "prezzo": 3.5
+            },
+            {
+              "nome": "Grande",
+              "prezzo": 7
+            }
+          ]
         },
         {
           "nome": "Vino della casa",
@@ -560,7 +675,8 @@
             "solfiti"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Caffè",
@@ -570,7 +686,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Montenegro",
@@ -582,7 +699,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         },
         {
           "nome": "Spritz Bianco",
@@ -596,7 +714,8 @@
           "descrizione": "",
           "allergeni": [],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
         }
       ],
       "evidenza": "",
@@ -609,7 +728,7 @@
       "piatti": [
         {
           "nome": "Tiramisù",
-          "prezzo": 6,
+          "prezzo": 5,
           "disponibile": true,
           "ingredienti": [
             "Mascarpone",
@@ -624,7 +743,82 @@
             "latte"
           ],
           "etichette": [],
-          "surgelato": false
+          "surgelato": false,
+          "formati": []
+        },
+        {
+          "nome": "Babà",
+          "prezzo": 5,
+          "disponibile": true,
+          "ingredienti": [
+            "Babà al rum"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte"
+          ],
+          "etichette": [],
+          "surgelato": false,
+          "formati": []
+        },
+        {
+          "nome": "Profiterol",
+          "prezzo": 5,
+          "disponibile": true,
+          "ingredienti": [
+            "Bignè",
+            "Crema",
+            "Cioccolato"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte"
+          ],
+          "etichette": [],
+          "surgelato": false,
+          "formati": []
+        },
+        {
+          "nome": "Crêpe alla Nutella",
+          "prezzo": 5,
+          "disponibile": true,
+          "ingredienti": [
+            "Crêpe",
+            "Nutella"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte",
+            "fruttaguscio",
+            "soia"
+          ],
+          "etichette": [],
+          "surgelato": false,
+          "formati": []
+        },
+        {
+          "nome": "Crêpe alla marmellata",
+          "prezzo": 5,
+          "disponibile": true,
+          "ingredienti": [
+            "Crêpe",
+            "Marmellata"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte"
+          ],
+          "etichette": [],
+          "surgelato": false,
+          "formati": []
         }
       ],
       "extra": [],

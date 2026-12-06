@@ -91,6 +91,8 @@
   }
   .item.off{opacity:.6}
   .item .ing{grid-column:1/-1}
+  .item .fmts{grid-column:1/-1}
+  .item .fmts .extra{margin-top:6px}
   .item .foot{grid-column:1/-1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .item .foot .check{margin-right:auto}
   .price-wrap{position:relative}

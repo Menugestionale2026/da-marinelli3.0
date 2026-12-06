@@ -229,6 +229,7 @@ function normalize(d) {
   d.sezioni ||= [];
   d.sezioni.forEach(s => {
     s.piatti ||= []; s.extra ||= [];
+    s.piatti.forEach(p => { p.formati ||= []; });
     s.nota ??= ""; s.evidenza ??= ""; s.etichettaCard ??= "";
     s.piatti.forEach(p => {
       p.ingredienti ||= []; p.allergeni ||= []; p.etichette ||= [];
@@ -281,6 +282,15 @@ function renderSections() {
             <div><label>Nome</label><input type="text" value="${esc(p.nome)}" data-s="${si}" data-p="${pi}" data-f="nome"></div>
             <div><label>Prezzo</label><div class="price-wrap"><input type="text" inputmode="decimal" value="${esc(fmtPrice(p.prezzo))}" data-s="${si}" data-p="${pi}" data-f="prezzo"></div></div>
             <div class="ing"><label>Ingredienti (separati da virgola)</label><textarea rows="2" data-s="${si}" data-p="${pi}" data-f="ingredienti">${esc(p.ingredienti.join(", "))}</textarea></div>
+            <div class="fmts"><label>Formati con prezzo diverso (facoltativi, es. Piccola / Grande)${p.formati.length ? " — il prezzo sopra diventa il più basso" : ""}</label>
+              ${p.formati.map((f, fi) => `
+              <div class="extra">
+                <input type="text" placeholder="Formato (es. Piccola)" value="${esc(f.nome)}" data-s="${si}" data-p="${pi}" data-fo="${fi}" data-f="nome">
+                <input type="text" inputmode="decimal" placeholder="Prezzo" value="${esc(fmtPrice(f.prezzo))}" data-s="${si}" data-p="${pi}" data-fo="${fi}" data-f="prezzo">
+                <button class="btn icon danger" title="Elimina formato" data-act="foDel" data-s="${si}" data-p="${pi}" data-fo="${fi}">✕</button>
+              </div>`).join("")}
+              <button class="btn small ghost" style="margin-top:8px" data-act="foAdd" data-s="${si}" data-p="${pi}">+ Aggiungi formato</button>
+            </div>
             <div class="more"><details class="adv">
               <summary>Allergeni, etichette e descrizione <span class="alg-sum">${p.allergeni.map(a => ALG[a]?.icona || "").join(" ") || "— nessun allergene segnato"}</span></summary>
               <div class="inner">
@@ -345,7 +355,11 @@ document.addEventListener("input", ev => {
   const s = data.sezioni[+t.dataset.s], f = t.dataset.f;
   if (t.dataset.p !== undefined) {
     const p = s.piatti[+t.dataset.p];
-    if (f === "ingredienti") p.ingredienti = t.value.split(/[,\n]/).map(x => x.trim()).filter(Boolean);
+    if (t.dataset.fo !== undefined) {
+      p.formati[+t.dataset.fo][f] = t.value;
+      if (f === "prezzo") t.classList.toggle("err", isNaN(parsePrice(t.value)));
+    }
+    else if (f === "ingredienti") p.ingredienti = t.value.split(/[,\n]/).map(x => x.trim()).filter(Boolean);
     else if (f === "surgelato") p.surgelato = t.checked;
     else if (f === "disponibile") { p.disponibile = t.checked; t.closest(".item").classList.toggle("off", !t.checked); }
     else if (f === "prezzo") { p.prezzo = t.value; t.classList.toggle("err", isNaN(parsePrice(t.value))); }
@@ -377,7 +391,7 @@ document.addEventListener("click", ev => {
     }
     b.classList.toggle("on"); return updateStatus();
   }
-  const si = +b.dataset.s, pi = +b.dataset.p, ei = +b.dataset.e, S = data.sezioni[si];
+  const si = +b.dataset.s, pi = +b.dataset.p, ei = +b.dataset.e, fo = +b.dataset.fo, S = data.sezioni[si];
   switch (b.dataset.act) {
     case "addSection": data.sezioni.push({ titolo: "Nuova sezione", sopratitolo: "", nota: "", evidenza: "", etichettaCard: "", piatti: [], extra: [] }); break;
     case "secUp": swap(data.sezioni, si, si - 1); break;
@@ -385,12 +399,14 @@ document.addEventListener("click", ev => {
     case "secDel":
       if (!confirm(`Eliminare la sezione "${S.titolo}" con tutti i suoi ${S.piatti.length} piatti?`)) return;
       data.sezioni.splice(si, 1); break;
-    case "itAdd": $("#search").value = ""; S.piatti.push({ nome: "", prezzo: "", disponibile: true, ingredienti: [], descrizione: "", allergeni: [], etichette: [], surgelato: false }); break;
+    case "itAdd": $("#search").value = ""; S.piatti.push({ nome: "", prezzo: "", disponibile: true, ingredienti: [], descrizione: "", allergeni: [], etichette: [], surgelato: false, formati: [] }); break;
     case "itUp": swap(S.piatti, pi, pi - 1); break;
     case "itDown": swap(S.piatti, pi, pi + 1); break;
     case "itDel":
       if (!confirm(`Eliminare "${S.piatti[pi].nome || "questo piatto"}"?`)) return;
       S.piatti.splice(pi, 1); break;
+    case "foAdd": S.piatti[pi].formati.push({ nome: "", prezzo: "" }); break;
+    case "foDel": S.piatti[pi].formati.splice(fo, 1); break;
     case "exAdd": S.extra.push({ testo: "", prezzo: "" }); break;
     case "exDel": S.extra.splice(ei, 1); break;
     default: return;
@@ -412,6 +428,13 @@ function validate() {
     s.piatti.forEach(p => {
       p.nome = String(p.nome).trim();
       if (!p.nome) errors.push(`In "${s.titolo}" c'è un piatto senza nome.`);
+      p.formati = (p.formati || []).filter(f => String(f.nome).trim() || String(f.prezzo).trim()).map(f => {
+        const v = parsePrice(f.prezzo);
+        if (!String(f.nome).trim()) errors.push(`In "${p.nome}" c'è un formato senza nome.`);
+        if (isNaN(v)) errors.push(`Prezzo non valido per il formato "${f.nome}" di "${p.nome}".`);
+        return { nome: String(f.nome).trim(), prezzo: v };
+      });
+      if (p.formati.length && p.formati.every(f => !isNaN(f.prezzo))) p.prezzo = Math.min(...p.formati.map(f => f.prezzo));
       const n = parsePrice(p.prezzo);
       if (isNaN(n)) errors.push(`Prezzo non valido per "${p.nome || "piatto senza nome"}" (scrivi solo il numero, es. 12 o 12,50).`);
       else p.prezzo = n;
