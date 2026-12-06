@@ -408,6 +408,28 @@
           "formati": []
         },
         {
+          "nome": "Quartiere",
+          "prezzo": 14,
+          "disponibile": true,
+          "ingredienti": [
+            "Porchetta",
+            "Friarielli",
+            "Provola",
+            "Maionese"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte"
+          ],
+          "etichette": [
+            "novita"
+          ],
+          "surgelato": false,
+          "formati": []
+        },
+        {
           "nome": "O' Pulcinella",
           "prezzo": 14,
           "disponibile": true,
