@@ -423,9 +423,7 @@
             "uova",
             "latte"
           ],
-          "etichette": [
-            "novita"
-          ],
+          "etichette": [],
           "surgelato": false,
           "formati": []
         },
