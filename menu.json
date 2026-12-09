@@ -320,7 +320,7 @@
             "latte"
           ],
           "etichette": [],
-          "surgelato": false,
+          "surgelato": true,
           "descrizione": "",
           "formati": []
         },
