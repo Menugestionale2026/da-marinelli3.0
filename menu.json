@@ -484,6 +484,30 @@
           "surgelato": false,
           "descrizione": "",
           "formati": []
+        },
+        {
+          "nome": "Bellucior",
+          "prezzo": 17,
+          "disponibile": true,
+          "ingredienti": [
+            "Hamburger",
+            "provola affumicata",
+            "uovo occhio dí bue",
+            "bacon",
+            "cipolla caramellata",
+            "maionese"
+          ],
+          "descrizione": "",
+          "allergeni": [
+            "glutine",
+            "uova",
+            "latte"
+          ],
+          "etichette": [
+            "novita"
+          ],
+          "surgelato": false,
+          "formati": []
         }
       ],
       "extra": [
