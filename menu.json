@@ -508,10 +508,10 @@
       "piatti": [
         {
           "nome": "Acqua naturale / frizzante",
-          "prezzo": 1.5,
+          "prezzo": 3,
           "disponibile": true,
           "ingredienti": [
-            "0,5 l"
+            "1L"
           ],
           "descrizione": "",
           "allergeni": [],
