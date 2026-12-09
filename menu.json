@@ -5,7 +5,7 @@
   "domicilio": "Asporto e consegna a domicilio",
   "domicilioDettagli": "Ordina e passa a ritirare in negozio, oppure ti portiamo i nostri panini direttamente a casa. Chiamaci per ordinare.",
   "locale": {
-    "telefono": "3331234567",
+    "telefono": "3934501257",
     "whatsapp": "",
     "email": "",
     "indirizzo": "Via R. Sanzio, 2, 34074",
@@ -14,8 +14,10 @@
     "instagram": "",
     "facebook": "",
     "orari": [
-      "Lun-Ven: 18:00-23:30",
-      "Sab-Dom 12:00-14:00/18:00-23:30"
+      "Lun-Mer-Gio-Ven: 1900-23:30",
+      "Sab: 19:00-00:30",
+      "Dom: 19:00-23:30",
+      "Martedì: Chiuso"
     ]
   },
   "infoAllergeni": "Le informazioni sugli allergeni sono indicative: le preparazioni possono contenere tracce di altri allergeni. Se hai allergie o intolleranze chiedi sempre al personale prima di ordinare.",
