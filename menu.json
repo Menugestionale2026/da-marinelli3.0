@@ -486,7 +486,7 @@
           "formati": []
         },
         {
-          "nome": "Bellucior",
+          "nome": "Belluciore",
           "prezzo": 17,
           "disponibile": true,
           "ingredienti": [
@@ -653,13 +653,13 @@
             },
             {
               "nome": "Grande",
-              "prezzo": 7
+              "prezzo": 7.5
             }
           ]
         },
         {
           "nome": "Grimbergen Blanche",
-          "prezzo": 3.5,
+          "prezzo": 4,
           "disponibile": true,
           "ingredienti": [
             "Birra di frumento",
@@ -674,11 +674,11 @@
           "formati": [
             {
               "nome": "Piccola",
-              "prezzo": 3.5
+              "prezzo": 4
             },
             {
               "nome": "Grande",
-              "prezzo": 7
+              "prezzo": 8
             }
           ]
         },
